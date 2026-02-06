@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/donescocom/public_html/magnorestv2
+    - /bin/rsync -av dist/ $DEPLOYPATH
